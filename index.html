@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07101d">
+
+    <title>الدعم الفني | تواصل معنا</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Tahoma, sans-serif;
+            color: #fff;
+            min-height: 100vh;
+
+            background:
+                radial-gradient(
+                    circle at 15% 15%,
+                    rgba(37, 211, 102, 0.15),
+                    transparent 30%
+                ),
+                radial-gradient(
+                    circle at 85% 85%,
+                    rgba(22, 138, 255, 0.15),
+                    transparent 30%
+                ),
+                #07101d;
+        }
+
+        .container {
+            width: min(1050px, 92%);
+            margin: auto;
+        }
+
+        /* Header */
+
+        header {
+            padding: 28px 0;
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo {
+            width: 46px;
+            height: 46px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 14px;
+
+            background: linear-gradient(
+                135deg,
+                #25d366,
+                #13ad54
+            );
+
+            font-size: 23px;
+
+            box-shadow:
+                0 10px 30px rgba(37, 211, 102, 0.25);
+        }
+
+        /* Main */
+
+        .hero {
+            min-height: calc(100vh - 110px);
+
+            display: grid;
+
+            grid-template-columns:
+                1.05fr
+                0.95fr;
+
+            gap: 55px;
+
+            align-items: center;
+
+            padding-bottom: 50px;
+        }
+
+        /* Left */
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+
+            padding: 9px 15px;
+
+            border-radius: 30px;
+
+            border: 1px solid rgba(255,255,255,0.1);
+
+            background: rgba(255,255,255,0.04);
+
+            color: #b8c7d9;
+
+            font-size: 13px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+
+            border-radius: 50%;
+
+            background: #25d366;
+
+            margin-left: 8px;
+
+            box-shadow:
+                0 0 15px #25d366;
+        }
+
+        h1 {
+            font-size: clamp(42px, 6vw, 72px);
+
+            line-height: 1.08;
+
+            margin: 20px 0;
+        }
+
+        h1 span {
+            color: #25d366;
+        }
+
+        .description {
+            max-width: 600px;
+
+            color: #aebdce;
+
+            font-size: 18px;
+
+            line-height: 2;
+        }
+
+        /* Buttons */
+
+        .buttons {
+            display: flex;
+
+            gap: 12px;
+
+            flex-wrap: wrap;
+
+            margin-top: 28px;
+        }
+
+        .whatsapp,
+        .call {
+            text-decoration: none;
+
+            padding: 16px 24px;
+
+            border-radius: 16px;
+
+            font-weight: 800;
+
+            transition: 0.25s;
+        }
+
+        .whatsapp {
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #25d366,
+                    #13ad54
+                );
+
+            box-shadow:
+                0 15px 35px
+                rgba(37, 211, 102, 0.22);
+        }
+
+        .whatsapp:hover {
+            transform: translateY(-4px);
+
+            box-shadow:
+                0 20px 45px
+                rgba(37, 211, 102, 0.35);
+        }
+
+        .call {
+            color: #dce7f2;
+
+            background: rgba(255,255,255,0.05);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.12);
+        }
+
+        .call:hover {
+            background: rgba(255,255,255,0.09);
+
+            transform: translateY(-3px);
+        }
+
+        .number {
+            margin-top: 22px;
+
+            color: #8091a5;
+
+            font-size: 14px;
+        }
+
+        .number strong {
+            color: white;
+
+            letter-spacing: 1px;
+        }
+
+        /* Card */
+
+        .card {
+            padding: 34px;
+
+            border-radius: 30px;
+
+            background:
+                rgba(255,255,255,0.06);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.12);
+
+            box-shadow:
+                0 30px 80px rgba(0,0,0,0.35);
+
+            backdrop-filter: blur(18px);
+        }
+
+        .card-icon {
+            width: 75px;
+            height: 75px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 23px;
+
+            background:
+                rgba(37,211,102,0.12);
+
+            border:
+                1px solid
+                rgba(37,211,102,0.25);
+
+            font-size: 38px;
+
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            font-size: 27px;
+
+            margin-bottom: 10px;
+        }
+
+        .card-description {
+            color: #a9b8c8;
+
+            line-height: 1.9;
+
+            font-size: 15px;
+        }
+
+        /* Information */
+
+        .info {
+            margin-top: 24px;
+        }
+
+        .info-item {
+            display: flex;
+
+            align-items: center;
+
+            gap: 13px;
+
+            margin-top: 12px;
+
+            padding: 14px;
+
+            border-radius: 16px;
+
+            background:
+                rgba(0,0,0,0.18);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.06);
+        }
+
+        .info-icon {
+            width: 42px;
+            height: 42px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 12px;
+
+            background:
+                rgba(255,255,255,0.06);
+
+            font-size: 21px;
+        }
+
+        .info-text small {
+            color: #8799ac;
+
+            display: block;
+        }
+
+        .info-text strong {
+            display: block;
+
+            margin-top: 3px;
+
+            font-size: 14px;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+
+            color: #66788d;
+
+            font-size: 12px;
+
+            padding-bottom: 22px;
+        }
+
+        /* Mobile */
+
+        @media (max-width: 800px) {
+
+            .hero {
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+
+                padding-top: 10px;
+            }
+
+            h1 {
+                font-size: 46px;
+            }
+
+            .description {
+                font-size: 16px;
+            }
+
+            .card {
+                padding: 26px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="container">
+
+    <div class="brand">
+
+        <div class="logo">
+            🛠️
+        </div>
+
+        <div>
+            مركز الدعم الفني
+        </div>
+
+    </div>
+
+</header>
+
+
+<main class="container hero">
+
+    <!-- القسم الرئيسي -->
+
+    <section>
+
+        <div class="badge">
+
+            <span class="dot"></span>
+
+            الدعم متاح عبر واتساب
+
+        </div>
+
+
+        <h1>
+
+            محتاج مساعدة؟
+
+            <br>
+
+            <span>إحنا معاك.</span>
+
+        </h1>
+
+
+        <p class="description">
+
+            لو عندك أي مشكلة أو استفسار،
+            تواصل مع فريق الدعم الفني مباشرة.
+            اضغط على الزر وابدأ محادثة واتساب في ثواني.
+
+        </p>
+
+
+        <div class="buttons">
+
+            <!-- واتساب -->
+
+            <a
+                class="whatsapp"
+                target="_blank"
+                rel="noopener"
+                href="https://wa.me/201014229409?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AF%D8%B9%D9%85%20%D8%A7%D9%84%D9%81%D9%86%D9%8A."
+            >
+
+                💬 تواصل عبر واتساب
+
+            </a>
+
+
+            <!-- اتصال -->
+
+            <a
+                class="call"
+                href="tel:01014229409"
+            >
+
+                📞 اتصال مباشر
+
+            </a>
+
+        </div>
+
+
+        <div class="number">
+
+            رقم الدعم:
+
+            <strong>
+                01014229409
+            </strong>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- الكارت -->
+
+    <aside class="card">
+
+        <div class="card-icon">
+            💬
+        </div>
+
+
+        <h2>
+            دعم سريع ومباشر
+        </h2>
+
+
+        <p class="card-description">
+
+            فريق الدعم جاهز لاستقبال رسالتك
+            ومساعدتك في حل المشكلة بأسرع
+            وقت ممكن.
+
+        </p>
+
+
+        <div class="info">
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    ⚡
+                </div>
+
+                <div class="info-text">
+
+                    <small>
+                        استجابة مباشرة
+                    </small>
+
+                    <strong>
+                        ابدأ المحادثة بضغطة واحدة
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    🔐
+                </div>
+
+                <div class="info-text">
+
+                    <small>
+                        خصوصية وأمان
+                    </small>
+
+                    <strong>
+                        تواصل آمن من خلال واتساب
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    📱
+                </div>
+
+                <div class="info-text">
+
+                    <small>
+                        متوافق مع جميع الأجهزة
+                    </small>
+
+                    <strong>
+                        موبايل وكمبيوتر
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </aside>
+
+</main>
+
+
+<footer>
+
+    © 2026 مركز الدعم الفني — جميع الحقوق محفوظة
+
+</footer>
+
+
+</body>
+</html>
